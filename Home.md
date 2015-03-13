@@ -14,7 +14,7 @@
 - Iterators & generators
   - Ref. : http://www.2ality.com/2013/06/iterators-generators.html
   - Ref. : http://www.2ality.com/2014/08/formatting-generator-asterisk.html
-- Variables et scoping : let it be !
+- Variables, constantes et scope : let it be !
   - Ref. : http://www.2ality.com/2015/02/es6-scoping.html
 - Executer du code : 
   - Méthode : inclure les deux librairies suivantes
