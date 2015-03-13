@@ -19,9 +19,9 @@
 - Executer du code : 
   - Méthode : inclure les deux librairies suivantes
 ```js
-    <script src="https://traceur-compiler.googlecode.com/git/bin/traceur.js"></script>
-    <script src="https://traceur-compiler.googlecode.com/git/src/bootstrap.js"></script>
-    <script type="text/traceur">
-      // insert ES6 code
-    </script>
+<script src="https://traceur-compiler.googlecode.com/git/bin/traceur.js"></script>
+<script src="https://traceur-compiler.googlecode.com/git/src/bootstrap.js"></script>
+<script type="text/traceur">
+   // insert ES6 code
+</script>
 ```
