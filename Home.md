@@ -14,8 +14,27 @@
 - Iterators & generators
   - Ref. : http://www.2ality.com/2013/06/iterators-generators.html
   - Ref. : http://www.2ality.com/2014/08/formatting-generator-asterisk.html
-- Variables, constantes et scope : let it be !
+- Variables, constantes, fonctions et scope : let it be !
   - Ref. : http://www.2ality.com/2015/02/es6-scoping.html
+  - Ref. : 
+```js
+<script>
+/**
+* @description 
+* Function with default explicitly declared parameters
+**/
+let myFunctionWithDefaultParameters = function(a = true, b = 114){
+  console.log(a, b);
+};
+
+myFunctionWithDefaultParameters(false, 1);
+// output
+-> false, 1
+myFunctionWithDefaultParameters();
+// output
+-> true, 114
+</script>
+```
 - Executer du code : 
   - Méthode : inclure les deux librairies suivantes
 ```js
