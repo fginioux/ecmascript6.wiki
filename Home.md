@@ -22,6 +22,12 @@
 <script src="https://traceur-compiler.googlecode.com/git/bin/traceur.js"></script>
 <script src="https://traceur-compiler.googlecode.com/git/src/bootstrap.js"></script>
 <script type="text/traceur">
-   // insert ES6 code
+// insert ES6 code
+let firstName = 'John';
+let lastName = 'Doe';
+let anonymous = { firstName, lastName };
+console.log(anonymous);
+//output
+Object {firstName: "john", lastName: "Doe"}
 </script>
 ```
