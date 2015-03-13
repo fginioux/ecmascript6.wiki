@@ -7,6 +7,5 @@
 - POO avec Classe et héritage pris en compte ;
   - Exemple de base ;
   - Extends pour des classes JS mais aussi des éléments de DOM : ex. 
-
-
+- Modules : the client side (http://www.2ality.com/2014/09/es6-modules-final.html)
 
