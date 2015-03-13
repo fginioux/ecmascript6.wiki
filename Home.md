@@ -14,6 +14,8 @@
 - Iterators & generators
   - Ref. : http://www.2ality.com/2013/06/iterators-generators.html
   - Ref. : http://www.2ality.com/2014/08/formatting-generator-asterisk.html
+  - Ref. : http://odetocode.com/blogs/scott/archive/2015/02/16/generators-in-ecmascript-6.aspx
+  - Ref. : https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators
 - Variables, constantes, fonctions et scope : let it be !
   - Ref. : http://www.2ality.com/2015/02/es6-scoping.html
   - Ref. : 
