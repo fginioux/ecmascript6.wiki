@@ -7,5 +7,21 @@
 - POO avec Classe et héritage pris en compte ;
   - Exemple de base ;
   - Extends pour des classes JS mais aussi des éléments de DOM : ex. 
-- Modules : the client side (http://www.2ality.com/2014/09/es6-modules-final.html)
-
+- Modules : the client side
+  - Ref. : http://www.2ality.com/2014/09/es6-modules-final.html
+- Promesses : paroles... paroles
+  - Ref. : http://www.2ality.com/2014/10/es6-promises-api.html
+- Iterators & generators
+  - Ref. : http://www.2ality.com/2013/06/iterators-generators.html
+  - Ref. : http://www.2ality.com/2014/08/formatting-generator-asterisk.html
+- Variables et scoping : let it be !
+  - Ref. : http://www.2ality.com/2015/02/es6-scoping.html
+- Executer du code : 
+  - Méthode : inclure les deux librairies suivantes
+```js
+    <script src="https://traceur-compiler.googlecode.com/git/bin/traceur.js"></script>
+    <script src="https://traceur-compiler.googlecode.com/git/src/bootstrap.js"></script>
+    <script type="text/traceur">
+      // insert ES6 code
+    </script>
+```
